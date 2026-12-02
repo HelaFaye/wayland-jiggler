@@ -72,5 +72,6 @@ This is a native Linux C utility that uses Wayland-session tooling and virtual i
 - Describe the mechanism and its limitations accurately. Do not claim undetectability, universal compositor compatibility, or guaranteed policy/workplace evasion; avoid collecting or transmitting user activity data.
 
 ## Upstream/dependency scope
+Verified GitHub fork metadata: parent/source repository is `emilszymecki/wayland-jiggler`.
 
 Verify the actual parent of this fork and review upstream ydotool/uinput interfaces, Linux kernel input APIs, and compositor/tool compatibility; avoid blind updates to the input path.
